@@ -12,7 +12,7 @@ Then, commit some code and submit a change to the relevant project! Brand New Co
 If you pick an issue that is a new project from [the list of open projects](https://github.com/BrandNewCongress/welcome/issues), that's great and we admire your ambition! This is how you can make something that we can use:
 
 * Make a note on the issue relevant to your project noting that you are working on it.
-* Start working on your own Github account and try to get a prototype running and deploying. We find the easiest way to deploy most things is to use [Heroku](https://heroku.com) -- just set up a free account there.
+* Start working on your own Github account and try to get a prototype running and deploying. We find the easiest way to deploy most things is to use [Heroku](https://heroku.com) -- just set up a free account there. A lot of our projects use Javascript -- here's a [production-ready starter kit](https://github.com/saikat/react-apollo-starter-kit) that uses React and [Apollo](http://www.apollostack.com/). Don't worry if you don't know about Apollo, you can easily remove that dependency.
 * Once you have a running prototype, leave a note on the original issue linking to your project and the demo.
 * Set up the labels described on [above](README.md#where-and-how-we-work).
 * Add a license to the project. We default to AGPL-v3.0, but we leave it to your discretion. 
